@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter For You 💙</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family:'Georgia', serif;
+    text-align:center;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    margin-top:120px;
+}
+
+.heart{
+    font-size:120px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.heart:hover{
+    transform:scale(1.2);
+}
+
+.subtitle{
+    margin-top:20px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+.letter{
+    display:none;
+    max-width:800px;
+    margin:60px auto;
+    padding:40px;
+    line-height:1.8;
+    font-size:20px;
+    animation:fade 2s ease-in-out;
+}
+
+@keyframes fade{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container" id="start">
+    <div class="heart" onclick="openLetter()">💙</div>
+    <div class="subtitle">
+        I know your favorite color is blue, that's why I put a blue heart… press on the heart 💙
+    </div>
+</div>
+
+<div class="letter" id="letter">
+
+<h2>To Someone Truly Special 💫</h2>
+
+<p>
+I’ve been thinking for a while about how to write this, because some feelings don’t come out easily.
+Not because they’re small… but because they’re too meaningful to simplify.
+Some people enter your life loudly, dramatically, and leave just as quickly.
+But you… you arrived quietly.
+And somehow, you stayed.
+</p>
+
+<p>
+You stayed in my thoughts.
+In my random smiles.
+In the way certain songs suddenly started meaning something.
+In the way my mood shifts just from remembering something you said.
+And that’s not something ordinary.
+That’s not something common.
+</p>
+
+<p>
+There is something incredibly rare about the way you exist.
+It’s not just your appearance, or your voice, or the way you laugh —
+although all of those things are beautiful in their own way.
+It’s deeper than that.
+It’s the energy you carry.
+The calm confidence.
+The kindness you show without trying to prove anything.
+The way you listen.
+The way you understand without judging.
+</p>
+
+<p>
+Being around you feels like exhaling after holding my breath for too long.
+It feels like warmth on a cold evening.
+It feels safe.
+And at the same time, exciting.
+Like something meaningful is unfolding slowly, without pressure.
+</p>
+
+<p>
+I admire the way your mind works.
+The way you think through things.
+The way you express yourself.
+You have depth — and depth is rare.
+You don’t just exist on the surface of life.
+You feel things.
+You reflect.
+You grow.
+And that’s something I respect deeply.
+</p>
+
+<p>
+I don’t know what the future holds.
+I don’t know where time will take us.
+But I do know this —
+meeting you has changed something in me.
+You reminded me that connection can be genuine.
+That conversations can matter.
+That someone’s presence can make a difference.
+</p>
+
+<p>
+You don’t even try to be special.
+You just are.
+And maybe that’s the most beautiful part.
+</p>
+
+<p>
+If life moves fast…
+If days get busy…
+If everything feels overwhelming…
+I hope you always remember that there is someone out there who truly appreciates you —
+not for what you do,
+but for who you are.
+</p>
+
+<p>
+You matter more than you think.
+Your presence leaves a mark.
+And whether this moment turns into a chapter,
+or just a beautiful memory,
+I’m grateful it exists.
+</p>
+
+<p>
+Because some people cross your path…
+And quietly make it brighter.
+</p>
+
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("start").style.display="none";
+    document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+</html>
